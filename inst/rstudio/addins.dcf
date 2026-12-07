@@ -1,0 +1,4 @@
+Name: AqueCo Studio
+Description: Interactive microbial ecology analysis
+Binding: aq_gui
+Interactive: true

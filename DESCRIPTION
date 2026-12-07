@@ -1,6 +1,6 @@
 Package: aqueco
 Title: Integrated Analysis and Visualization of Amplicon Microbiome Data
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: person("Xucong", "Lyu", role = c("aut", "cre"), email = "lvxvcong@outlook.com")
 Description: A modular workflow for importing, validating, summarizing, analyzing,
     and visualizing 16S and ITS amplicon sequencing data, including taxonomic
@@ -37,5 +37,7 @@ Suggests:
     aplot,
     linkET,
     adespatial,
-    geosphere
+    geosphere,
+    shiny (>= 1.5.0),
+    rstudioapi
 Config/testthat/edition: 3

@@ -77,3 +77,11 @@ export(aq_venn)
 export(aq_vpa)
 export(aq_vpa_plot)
 export(theme_aq)
+
+export(aq_gui)
+
+importFrom(vegan,rda)
+importFrom(vegan,cca)
+
+export(aq_project_save)
+export(aq_project_load)

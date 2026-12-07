@@ -25,7 +25,7 @@ No Quarto, GitHub Pages, or tutorial website is needed.
 
 - 23 English chapter pages and a `docs/README.md` table of contents.
 - 19 figure placeholder PNGs in `docs/images/`.
-- Examples and signatures grounded in AqueCo 0.1.0 source documentation.
+- Examples and signatures grounded in AqueCo 0.2.0 source documentation.
 - A 64-function exported API reference.
 
 ## Important

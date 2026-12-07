@@ -23,7 +23,7 @@ This manual is written for microbial ecologists, graduate students, and research
 
 ## Tutorial conventions
 
-- R code uses `aqueco 0.1.0`.
+- R code uses `aqueco 0.2.0`.
 - The bundled example has 18 samples across KO, OE, and WT treatments.
 - Placeholder figures are **not actual analytical outputs**.
 - Code snippets were checked against source help signatures but have not been executed as a complete tutorial.

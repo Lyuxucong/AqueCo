@@ -19,3 +19,4 @@
 ## Verification
 The source and test files are included, but no R runtime is available in this environment.
 Run `devtools::test(filter="performance")` and `devtools::check()` locally.
+

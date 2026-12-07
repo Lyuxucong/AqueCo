@@ -13,3 +13,4 @@ Install `ape` and `picante` for phylogenetic betaNRI / betaNTI; `vegan` and `ggp
 - For RCbray, use nonnegative integer raw counts.
 - Pairwise Wilcoxon p-values are exploratory because sample pairs are nonindependent.
 - This build has not been run in an R environment here; run testthat and compare against microeco before publication.
+

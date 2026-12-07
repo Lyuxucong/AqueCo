@@ -81,7 +81,7 @@ For a manuscript, report the sample size, filtering criteria, input abundance sc
 
 ### Example Methods wording
 
-> We analyzed the relevant microbial community characteristics using AqueCo (version 0.1.0). The analysis settings, input scale, filtering thresholds, and statistical tests were specified according to the study design. [Replace this sentence with the actual method, parameters, and sample numbers.]
+> We analyzed the relevant microbial community characteristics using AqueCo (version 0.2.0). The analysis settings, input scale, filtering thresholds, and statistical tests were specified according to the study design. [Replace this sentence with the actual method, parameters, and sample numbers.]
 
 ### Example Results wording
 

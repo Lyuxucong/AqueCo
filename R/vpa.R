@@ -244,11 +244,13 @@ aq_vpa_plot <- function(data, cutoff = 0, digits = 2,
   if (is.null(colors)) colors <- aq_pal("nature", length(data$group_names))
   if (length(colors) != length(data$group_names))
     stop("`colors` must have one color per explanatory group.")
+  if (!is.numeric(alpha) || length(alpha) != 1L || !is.finite(alpha) || alpha < 0 || alpha > 1)
+    stop("`alpha` must be between 0 and 1.")
   graphics::plot(
     data$varpart,
     Xnames = data$group_names,
     bg = colors,
-    alpha = alpha,
+    alpha = as.integer(round(255 * alpha)),
     cutoff = cutoff,
     digits = digits,
     cex = cex,

@@ -1,6 +1,6 @@
 # AqueCo User Manual
 
-**A comprehensive English-language guide to AqueCo 0.1.0**
+**A comprehensive English-language guide to AqueCo 0.2.0**
 
 **Author and maintainer:** Xucong Lyu · lvxvcong@outlook.com
 
@@ -59,3 +59,7 @@ Place this `docs/` folder in the root of your AqueCo repository. Add the followi
 ```
 
 GitHub renders the Markdown pages and links automatically. No website configuration is required.
+
+
+
+[Complete user guide with AqueCo Studio](AqueCo_Complete_User_Guide.md)

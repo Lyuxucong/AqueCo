@@ -114,6 +114,9 @@ aq_rda_cca <- function(data, method = c("RDA", "CCA"),
     grp <- factor(rep("All", nrow(env)), levels = "All")
   }
 
+  # Model updates during forward selection may evaluate unqualified calls.
+  rda <- vegan::rda
+  cca <- vegan::cca
   Y <- comm_use
   full_formula <- stats::reformulate(names(env), response = "Y")
   null_formula <- Y ~ 1
@@ -160,11 +163,11 @@ aq_rda_cca <- function(data, method = c("RDA", "CCA"),
   eig <- if (length(selected_vars)) vegan::eigenvals(model, model = "constrained") else numeric()
   total_eig <- sum(eig, na.rm = TRUE)
   axis_df <- data.frame(
-    Axis = paste0(if (method == "RDA") "RDA" else "CCA", seq_along(eig)),
+    Axis = if (length(eig)) paste0(method, seq_along(eig)) else character(),
     Eigenvalue = as.numeric(eig),
-    Explained_constrained_pct = if (total_eig > 0) as.numeric(eig) / total_eig * 100 else NA_real_,
+    Explained_constrained_pct = if (total_eig > 0) as.numeric(eig) / total_eig * 100 else rep(NA_real_, length(eig)),
     Explained_total_pct = if (!is.null(model$tot.chi) && model$tot.chi > 0)
-      as.numeric(eig) / model$tot.chi * 100 else NA_real_
+      as.numeric(eig) / model$tot.chi * 100 else rep(NA_real_, length(eig))
   )
   if (nrow(axis_df) > 0) axis_df <- utils::head(axis_df, 2)
 

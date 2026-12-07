@@ -2,7 +2,7 @@
 
 [← Table of contents](README.md)
 
-The following functions are exported in the inspected AqueCo 0.1.0 source. To view detailed arguments and return values, run `?function_name` in R.
+The following functions are exported in the inspected AqueCo 0.2.0 source. To view detailed arguments and return values, run `?function_name` in R.
 
 | Function | Help command |
 |---|---|
